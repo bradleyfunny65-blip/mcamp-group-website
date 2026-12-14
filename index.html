@@ -3,102 +3,593 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="MCAMP GROUP - Entrepreneuriat, innovation et développement en Haïti et aux États-Unis.">
+<meta name="description" content="MCAMP GROUP, antrepriz, inovasyon ak devlopman ann Ayiti ak Ozetazini.">
+<meta name="theme-color" content="#075b36">
+
 <title>MCAMP GROUP | Toujou an vè</title>
+
 <style>
-:root{--green:#075b2a;--bright:#28a745;--pale:#eff8f0;--ink:#173321;--white:#fff}
-*{box-sizing:border-box} html{scroll-behavior:smooth}
-body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
-a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
-header{background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 2px 14px #1232}
-.top{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0}
-.brand{display:flex;align-items:center;gap:10px;color:var(--green);font-weight:900;font-size:clamp(1.5rem,4vw,2.3rem);line-height:.9}
-.leaf{font-size:2.4rem;color:var(--bright)}.brand small{display:block;font-size:.72rem;letter-spacing:2px;color:var(--bright);text-align:center}
-.tagline{font-weight:700;color:#45624e}
-.lang button{border:1px solid #c8dfcd;background:#fff;color:var(--green);padding:8px 10px;border-radius:20px;cursor:pointer;margin-left:4px;font-weight:700}
-.lang button.active,.btn{background:var(--green);color:#fff}
-nav{background:var(--green);color:#fff}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 0;flex-wrap:wrap}
-nav a{font-weight:700;font-size:.94rem}nav a:hover{color:#baf2c5}
-.hero{background:linear-gradient(110deg,#eaf7ed,#d6efdc);padding:64px 0}
-.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:35px}
-.kicker{color:var(--bright);font-weight:800;text-transform:uppercase;letter-spacing:2px}
-h1{font-size:clamp(2.5rem,6vw,4.7rem);line-height:.98;margin:12px 0;color:var(--green)}
-.script{font-size:clamp(1.7rem,4vw,2.6rem);font-style:italic;font-weight:700;color:#26763e}
-.hero p{font-size:1.12rem;max-width:620px}
-.btn{display:inline-block;padding:13px 22px;border-radius:28px;font-weight:800;margin:8px 8px 0 0}
-.btn.alt{background:#fff;color:var(--green);border:1px solid #b5d9bd}
-.hero-card{background:linear-gradient(145deg,#0a6b32,#35ad4e);color:#fff;border-radius:28px;padding:34px;min-height:250px;display:flex;flex-direction:column;justify-content:center;box-shadow:0 15px 35px #075b2a30}
-.hero-card strong{font-size:2rem;line-height:1.1}.hero-card span{margin-top:14px}
-section{padding:56px 0}.section-title{text-align:center;color:var(--green);font-size:2rem;margin:0 0 8px}
-.sub{text-align:center;color:#5b7561;margin:0 auto 30px;max-width:700px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.card{border:1px solid #dceade;border-radius:17px;padding:22px;background:#fff;box-shadow:0 6px 18px #0b5a2010}
-.icon{font-size:2rem}.card h3{color:var(--green);margin:8px 0}.card p{margin:0;color:#506657}
-.about{background:var(--pale)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
-.about-box{background:#fff;border-radius:20px;padding:28px;border-left:6px solid var(--bright)}
-.pill{display:inline-block;background:#e3f5e7;color:var(--green);padding:6px 12px;border-radius:20px;font-weight:700;margin:4px}
-.contact{background:var(--green);color:#fff}.contact .section-title,.contact .sub{color:#fff}
-.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.contact-card{background:#ffffff14;border:1px solid #ffffff40;padding:22px;border-radius:16px}
-footer{background:#043d1c;color:#d8f0de;text-align:center;padding:22px}
-@media(max-width:760px){.top{align-items:flex-start;flex-direction:column}.hero-grid,.about-grid{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.contact-grid{grid-template-columns:1fr}nav .wrap{justify-content:center}.tagline{display:none}}
-@media(max-width:460px){.grid{grid-template-columns:1fr}.hero{padding:42px 0}}
+:root {
+--green:#075b36;
+--dark:#034326;
+--light:#eaf7ef;
+--gold:#d5b36a;
+--ink:#17231c;
+--white:#ffffff;
+}
+
+* {
+box-sizing:border-box;
+margin:0;
+padding:0;
+}
+
+html {
+scroll-behavior:smooth;
+}
+
+body {
+font-family:Arial,Helvetica,sans-serif;
+color:var(--ink);
+line-height:1.6;
+}
+
+a {
+text-decoration:none;
+color:inherit;
+}
+
+header {
+background:white;
+position:sticky;
+top:0;
+z-index:100;
+box-shadow:0 2px 12px #00000012;
+}
+
+nav {
+max-width:1200px;
+margin:auto;
+padding:15px 5%;
+display:flex;
+align-items:center;
+justify-content:space-between;
+flex-wrap:wrap;
+gap:15px;
+}
+
+.logo {
+font-size:27px;
+font-weight:900;
+color:var(--green);
+}
+
+.logo span {
+color:var(--gold);
+}
+
+.links {
+display:flex;
+gap:20px;
+align-items:center;
+flex-wrap:wrap;
+}
+
+.links a {
+font-weight:600;
+font-size:14px;
+}
+
+.links a:hover {
+color:var(--green);
+}
+
+.languages button {
+border:1px solid #ddd;
+background:white;
+padding:7px 10px;
+cursor:pointer;
+border-radius:20px;
+}
+
+.languages button:hover {
+background:var(--green);
+color:white;
+}
+
+.hero {
+background:linear-gradient(120deg,#034326,#087b49);
+color:white;
+padding:100px 7%;
+}
+
+.hero-content {
+max-width:1200px;
+margin:auto;
+display:grid;
+grid-template-columns:1.2fr .8fr;
+align-items:center;
+gap:40px;
+}
+
+.hero h1 {
+font-size:clamp(40px,6vw,70px);
+line-height:1.1;
+margin:15px 0;
+}
+
+.hero h1 span {
+color:#d5b36a;
+}
+
+.hero p {
+font-size:18px;
+max-width:600px;
+}
+
+.tag {
+color:#e4cf9c;
+font-weight:bold;
+letter-spacing:2px;
+}
+
+.hero-box {
+background:#ffffff15;
+border:1px solid #ffffff40;
+border-radius:20px;
+padding:40px;
+text-align:center;
+}
+
+.hero-box h2 {
+font-size:30px;
+margin-bottom:15px;
+}
+
+.btn {
+display:inline-block;
+padding:13px 25px;
+border-radius:30px;
+background:var(--gold);
+color:#17231c;
+font-weight:bold;
+margin-top:20px;
+}
+
+.btn:hover {
+opacity:.85;
+}
+
+section {
+padding:75px 7%;
+}
+
+.container {
+max-width:1200px;
+margin:auto;
+}
+
+.section-title {
+text-align:center;
+margin-bottom:45px;
+}
+
+.section-title h2 {
+color:var(--green);
+font-size:35px;
+}
+
+.section-title p {
+color:#65736a;
+}
+
+.about {
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:45px;
+align-items:center;
+}
+
+.about h2 {
+font-size:34px;
+color:var(--green);
+margin-bottom:20px;
+}
+
+.about-card {
+background:var(--light);
+padding:35px;
+border-radius:20px;
+}
+
+.values {
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+margin-top:30px;
+}
+
+.value {
+background:white;
+padding:20px;
+border-radius:12px;
+border:1px solid #e5eee7;
+text-align:center;
+}
+
+.branches {
+background:#f5f8f5;
+}
+
+.grid {
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:22px;
+}
+
+.card {
+background:white;
+padding:28px;
+border-radius:16px;
+border:1px solid #e8eee9;
+transition:.3s;
+}
+
+.card:hover {
+transform:translateY(-5px);
+box-shadow:0 10px 25px #00000010;
+}
+
+.card .icon {
+font-size:35px;
+margin-bottom:12px;
+}
+
+.card h3 {
+color:var(--green);
+font-size:21px;
+margin-bottom:10px;
+}
+
+.card p {
+color:#647067;
+}
+
+.mission {
+background:var(--green);
+color:white;
+text-align:center;
+}
+
+.mission h2 {
+font-size:35px;
+margin-bottom:20px;
+}
+
+.mission p {
+max-width:800px;
+margin:auto;
+font-size:18px;
+}
+
+.contact {
+background:var(--light);
+}
+
+.contact-box {
+max-width:750px;
+margin:auto;
+background:white;
+padding:35px;
+border-radius:18px;
+text-align:center;
+}
+
+.contact-box p {
+margin:12px 0;
+}
+
+.contact-box a {
+color:var(--green);
+font-weight:bold;
+}
+
+footer {
+background:#10271b;
+color:white;
+padding:35px 7%;
+text-align:center;
+}
+
+footer span {
+color:var(--gold);
+}
+
+@media(max-width:800px) {
+.hero-content,
+.about {
+grid-template-columns:1fr;
+}
+
+.grid {
+grid-template-columns:repeat(2,1fr);
+}
+
+.values {
+grid-template-columns:1fr;
+}
+
+nav {
+justify-content:center;
+}
+
+.links {
+justify-content:center;
+}
+}
+
+@media(max-width:520px) {
+.grid {
+grid-template-columns:1fr;
+}
+
+.hero {
+padding:65px 6%;
+}
+
+section {
+padding:55px 6%;
+}
+}
 </style>
 </head>
+
 <body>
+
 <header>
-  <div class="wrap top">
-    <a class="brand" href="#home" aria-label="MCAMP GROUP"><span class="leaf">❧</span><span>MCAMP<small>GROUP</small></span></a>
-    <div class="tagline" data-i18n="tagline">Entrepreneuriat • Innovation • Développement</div>
-    <div class="lang" aria-label="Language selector">
-      <button class="active" data-lang="ht">Kreyòl</button><button data-lang="en">English</button><button data-lang="fr">Français</button>
-    </div>
-  </div>
-  <nav><div class="wrap">
-    <a href="#home" data-i18n="navHome">Akèy</a><a href="#about" data-i18n="navAbout">Konsènan nou</a><a href="#services" data-i18n="navServices">Sèvis nou yo</a><a href="#companies" data-i18n="navCompanies">Branch MCAMP yo</a><a href="#contact" data-i18n="navContact">Kontakte nou</a>
-  </div></nav>
+<nav>
+<a href="#home" class="logo">MCAMP <span>GROUP</span></a>
+
+<div class="links">
+<a href="#home" data-ht="Akèy" data-en="Home" data-fr="Accueil">Akèy</a>
+<a href="#about" data-ht="Konsènan nou" data-en="About us" data-fr="À propos">Konsènan nou</a>
+<a href="#branches" data-ht="Branch MCAMP yo" data-en="Our branches" data-fr="Nos branches">Branch MCAMP yo</a>
+<a href="#contact" data-ht="Kontakte nou" data-en="Contact" data-fr="Contact">Kontakte nou</a>
+</div>
+
+<div class="languages">
+<button onclick="changeLang('ht')">Kreyòl</button>
+<button onclick="changeLang('en')">English</button>
+<button onclick="changeLang('fr')">Français</button>
+</div>
+</nav>
 </header>
+
 <main>
-<section class="hero" id="home"><div class="wrap hero-grid">
-  <div><div class="kicker" data-i18n="kicker">Yon gwoup antrepriz</div><h1>MCAMP GROUP</h1><div class="script" data-i18n="slogan">Toujou an vè</div>
-  <p data-i18n="intro">Nou angaje pou sèvi kliyan ann Ayiti ak Ozetazini atravè sèvis serye, pwofesyonèl ak solisyon ki ankouraje devlopman.</p>
-  <a class="btn" href="#services" data-i18n="explore">Dekouvri sèvis nou yo →</a><a class="btn alt" href="#contact" data-i18n="talk">Pale avèk nou</a></div>
-  <div class="hero-card"><strong data-i18n="heroQuote">Ansanm pou yon pi bon demen.</strong><span data-i18n="heroText">Antreprenarya • Inovasyon • Devlopman</span></div>
-</div></section>
-<section id="services"><div class="wrap"><h2 class="section-title" data-i18n="servicesTitle">Sèvis nou yo</h2><p class="sub" data-i18n="servicesSub">Dekouvri domèn kote MCAMP ap devlope solisyon pou kliyan ak kominote yo.</p>
+
+<section class="hero" id="home">
+<div class="hero-content">
+
+<div>
+<p class="tag">ENTREPRENEURIAT • INOVASYON • DEVLOPMAN</p>
+
+<h1>MCAMP <span>GROUP</span></h1>
+
+<h2 data-ht="Toujou an vè"
+data-en="Always in green"
+data-fr="Toujours en vert">Toujou an vè</h2>
+
+<p data-ht="Nou angaje pou sèvi kliyan ann Ayiti ak Ozetazini atravè sèvis serye, pwofesyonèl ak solisyon ki ankouraje devlopman."
+data-en="We are committed to serving customers in Haiti and the United States through reliable, professional services and solutions that encourage development."
+data-fr="Nous nous engageons à servir nos clients en Haïti et aux États-Unis grâce à des services fiables et professionnels et à des solutions qui encouragent le développement.">
+Nou angaje pou sèvi kliyan ann Ayiti ak Ozetazini atravè sèvis serye, pwofesyonèl ak solisyon ki ankouraje devlopman.
+</p>
+
+<a href="#branches" class="btn"
+data-ht="Dekouvri sèvis nou yo →"
+data-en="Discover our services →"
+data-fr="Découvrez nos services →">Dekouvri sèvis nou yo →</a>
+</div>
+
+<div class="hero-box">
+<h2 data-ht="Ansanm pou yon pi bon demen."
+data-en="Together for a better tomorrow."
+data-fr="Ensemble pour un avenir meilleur.">Ansanm pou yon pi bon demen.</h2>
+
+<p>Entreprenarya • Inovasyon • Devlopman</p>
+</div>
+
+</div>
+</section>
+
+<section id="about">
+<div class="container about">
+
+<div>
+<h2 data-ht="Kiyès nou ye?"
+data-en="Who are we?"
+data-fr="Qui sommes-nous?">Kiyès nou ye?</h2>
+
+<p data-ht="MCAMP GROUP se yon antrepriz ki ap devlope plizyè domèn aktivite ann Ayiti ak Ozetazini. Objektif nou se kreye opòtinite, bay bon sèvis epi kontribye nan devlopman ekonomik ak sosyal."
+data-en="MCAMP GROUP is a company developing activities across several sectors in Haiti and the United States. Our goal is to create opportunities, provide quality services, and contribute to economic and social development."
+data-fr="MCAMP GROUP est une entreprise qui développe plusieurs secteurs d'activité en Haïti et aux États-Unis. Notre objectif est de créer des opportunités, d'offrir des services de qualité et de contribuer au développement économique et social.">
+MCAMP GROUP se yon antrepriz ki ap devlope plizyè domèn aktivite ann Ayiti ak Ozetazini. Objektif nou se kreye opòtinite, bay bon sèvis epi kontribye nan devlopman ekonomik ak sosyal.
+</p>
+</div>
+
+<div class="about-card">
+<h2 data-ht="Vizyon nou"
+data-en="Our vision"
+data-fr="Notre vision">Vizyon nou</h2>
+
+<p data-ht="Vin yon gwoup antrepriz ki gen kapasite pou devlope solisyon dirab, kreye travay epi sèvi kominote yo."
+data-en="To become a business group capable of developing sustainable solutions, creating jobs, and serving communities."
+data-fr="Devenir un groupe d'entreprises capable de développer des solutions durables, de créer des emplois et de servir les communautés.">
+Vin yon gwoup antrepriz ki gen kapasite pou devlope solisyon dirab, kreye travay epi sèvi kominote yo.
+</p>
+</div>
+
+</div>
+</section>
+
+<section class="branches" id="branches">
+<div class="container">
+
+<div class="section-title">
+<h2 data-ht="Branch MCAMP yo"
+data-en="Our business divisions"
+data-fr="Nos branches d'activité">Branch MCAMP yo</h2>
+
+<p data-ht="Plizyè domèn, yon sèl vizyon."
+data-en="Multiple sectors, one vision."
+data-fr="Plusieurs secteurs, une seule vision.">
+Plizyè domèn, yon sèl vizyon.
+</p>
+</div>
+
 <div class="grid">
-<div class="card"><div class="icon">💸</div><h3>Money Transfer</h3><p data-i18n="s1">Sèvis transfè lajan ak asistans pou tranzaksyon.</p></div>
-<div class="card"><div class="icon">🛒</div><h3>Online Purchases</h3><p data-i18n="s2">Asistans pou acha sou entènèt.</p></div>
-<div class="card"><div class="icon">💵</div><h3>Buy &amp; Sell USD</h3><p data-i18n="s3">Sèvis achte ak vann dola, selon kondisyon ki aplikab.</p></div>
-<div class="card"><div class="icon">🧾</div><h3>MCAMP TAX</h3><p data-i18n="s4">Preparasyon taks ak asistans pou dokiman fiskal.</p></div>
-<div class="card"><div class="icon">🧹</div><h3>MCAMP Entretien</h3><p data-i18n="s5">Sèvis netwayaj pou kay, biwo ak espas komèsyal.</p></div>
-<div class="card"><div class="icon">🏗️</div><h3>MCAMP Construction</h3><p data-i18n="s6">Inisyativ ak sèvis nan domèn konstriksyon.</p></div>
-<div class="card"><div class="icon">🌱</div><h3>MCAMP Agriculture</h3><p data-i18n="s7">Pwojè agrikòl ak devlopman pwodiksyon.</p></div>
-<div class="card"><div class="icon">🚘</div><h3>MCAMP Car Wash</h3><p data-i18n="s8">Sèvis lave ak swen otomobil.</p></div>
-<div class="card"><div class="icon">🎙️</div><h3>MCAMP Media</h3><p data-i18n="s9">Kreyasyon kontni, medya ak kominikasyon.</p></div>
-</div></div></section>
-<section class="about" id="about"><div class="wrap about-grid">
-<div><h2 class="section-title" style="text-align:left" data-i18n="aboutTitle">Konsènan MCAMP GROUP</h2><p data-i18n="aboutText">MCAMP GROUP se yon gwoup antrepriz k ap devlope plizyè aktivite ann Ayiti ak Ozetazini. Nou vle mete sèvis, inisyativ ak opòtinite ansanm pou reponn ak bezwen kliyan nou yo.</p><span class="pill">Haïti</span><span class="pill">United States</span><span class="pill">Innovation</span></div>
-<div class="about-box"><h3 data-i18n="missionTitle">Misyon nou</h3><p data-i18n="missionText">Ofri sèvis ki serye, ankouraje antreprenarya epi kontribye nan devlopman ekonomik ak sosyal.</p><h3 data-i18n="visionTitle">Vizyon nou</h3><p data-i18n="visionText">Bati yon gwoup antrepriz ki gen konfyans kliyan li yo epi ki grandi sou mache entènasyonal la.</p></div>
-</div></section>
-<section id="companies"><div class="wrap"><h2 class="section-title" data-i18n="branchesTitle">Branch MCAMP yo</h2><p class="sub" data-i18n="branchesSub">Yon sèl gwoup, plizyè domèn aktivite.</p><div class="grid">
-<div class="card"><h3>MCAMP TAX</h3><p data-i18n="b1">Sèvis taks.</p></div><div class="card"><h3>MCAMP MONEY TRANSFER</h3><p data-i18n="b2">Transfè lajan ak sèvis finansye.</p></div><div class="card"><h3>MCAMP ENTRETIEN</h3><p data-i18n="b3">Netwayaj ak antretyen.</p></div><div class="card"><h3>MCAMP CONSTRUCTION</h3><p data-i18n="b4">Konstriksyon.</p></div><div class="card"><h3>MCAMP AGRICULTURE</h3><p data-i18n="b5">Agrikilti ak elvaj.</p></div><div class="card"><h3>MCAMP CAR WASH</h3><p data-i18n="b6">Lave machin.</p></div><div class="card"><h3>MCAMP MEDIA</h3><p data-i18n="b7">Medya ak kominikasyon.</p></div></div></div></section>
-<section class="contact" id="contact"><div class="wrap"><h2 class="section-title" data-i18n="contactTitle">Kontakte MCAMP GROUP</h2><p class="sub" data-i18n="contactSub">Pou plis enfòmasyon sou sèvis nou yo, kontakte ekip la.</p>
-<div class="contact-grid"><div class="contact-card"><h3 data-i18n="phone">Telefòn</h3><a href="tel:+17818017814">+1 781-801-7814</a></div><div class="contact-card"><h3>Email</h3><a href="mailto:bradleyfunny65@gmail.com">bradleyfunny65@gmail.com</a></div><div class="contact-card"><h3>WhatsApp</h3><a href="https://wa.me/17818017814" target="_blank" rel="noopener" data-i18n="whatsapp">Ekri nou sou WhatsApp →</a></div></div>
-</div></section>
+
+<div class="card">
+<div class="icon">💼</div>
+<h3>MCAMP SERVICES-CISE</h3>
+<p data-ht="Transfè lajan, acha sou entènèt, sèvis finansye ak preparasyon deklarasyon taks."
+data-en="Money transfers, online shopping, financial services, and tax preparation."
+data-fr="Transferts d'argent, achats en ligne, services financiers et préparation des déclarations fiscales.">
+Transfè lajan, acha sou entènèt, sèvis finansye ak preparasyon deklarasyon taks.
+</p>
+</div>
+
+<div class="card">
+<div class="icon">🌱</div>
+<h3>MCAMP AGRI</h3>
+<p data-ht="Agrikilti, elvaj, pwodiksyon manje ak devlopman sektè agrikòl."
+data-en="Agriculture, livestock, food production, and agricultural development."
+data-fr="Agriculture, élevage, production alimentaire et développement agricole.">
+Agrikilti, elvaj, pwodiksyon manje ak devlopman sektè agrikòl.
+</p>
+</div>
+
+<div class="card">
+<div class="icon">🏗️</div>
+<h3>MCAMP MATERYO KONSTRIKSYON</h3>
+<p data-ht="Komès ak distribisyon materyèl pou konstriksyon."
+data-en="Construction materials sales and distribution."
+data-fr="Vente et distribution de matériaux de construction.">
+Komès ak distribisyon materyèl pou konstriksyon.
+</p>
+</div>
+
+<div class="card">
+<div class="icon">🧹</div>
+<h3>MCAMP ENTRETIEN</h3>
+<p data-ht="Sèvis netwayaj pou kay, apatman, biwo, biznis ak lòt etablisman."
+data-en="Cleaning services for homes, apartments, offices, businesses, and other facilities."
+data-fr="Services de nettoyage pour maisons, appartements, bureaux, entreprises et autres établissements.">
+Sèvis netwayaj pou kay, apatman, biwo, biznis ak lòt etablisman.
+</p>
+</div>
+
+<div class="card">
+<div class="icon">🚗</div>
+<h3>MCAMP CAR WASH</h3>
+<p data-ht="Sèvis lave machin ak swen pou otomobil."
+data-en="Car washing and vehicle care services."
+data-fr="Services de lavage et d'entretien automobile.">
+Sèvis lave machin ak swen pou otomobil.
+</p>
+</div>
+
+<div class="card">
+<div class="icon">🎥</div>
+<h3>MCAMP MEDIA</h3>
+<p data-ht="Kreyasyon kontni, pwodiksyon videyo, kominikasyon ak piblisite."
+data-en="Content creation, video production, communications, and advertising."
+data-fr="Création de contenu, production vidéo, communication et publicité.">
+Kreyasyon kontni, pwodiksyon videyo, kominikasyon ak piblisite.
+</p>
+</div>
+
+<div class="card">
+<div class="icon">🐔</div>
+<h3>MCAMP FERME AGRICOLE</h3>
+<p data-ht="Pwodiksyon agrikòl ak elvaj pou kontribye nan sekirite alimantè."
+data-en="Agricultural production and livestock farming to contribute to food security."
+data-fr="Production agricole et élevage pour contribuer à la sécurité alimentaire.">
+Pwodiksyon agrikòl ak elvaj pou kontribye nan sekirite alimantè.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="mission">
+<div class="container">
+<h2 data-ht="Misyon nou"
+data-en="Our mission"
+data-fr="Notre mission">Misyon nou</h2>
+
+<p data-ht="Kreye opòtinite ekonomik, ankouraje antreprenarya, devlope sèvis ki reponn ak bezwen kliyan yo epi kontribye nan yon pi bon avni pou kominote nou yo."
+data-en="To create economic opportunities, encourage entrepreneurship, develop services that meet customer needs, and contribute to a better future for our communities."
+data-fr="Créer des opportunités économiques, encourager l'entrepreneuriat, développer des services répondant aux besoins des clients et contribuer à un avenir meilleur pour nos communautés.">
+Kreye opòtinite ekonomik, ankouraje antreprenarya, devlope sèvis ki reponn ak bezwen kliyan yo epi kontribye nan yon pi bon avni pou kominote nou yo.
+</p>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="container">
+
+<div class="section-title">
+<h2 data-ht="Kontakte MCAMP GROUP"
+data-en="Contact MCAMP GROUP"
+data-fr="Contactez MCAMP GROUP">Kontakte MCAMP GROUP</h2>
+
+<p data-ht="Nou disponib pou reponn kesyon ou yo."
+data-en="We are available to answer your questions."
+data-fr="Nous sommes disponibles pour répondre à vos questions.">
+Nou disponib pou reponn kesyon ou yo.
+</p>
+</div>
+
+<div class="contact-box">
+<p>📧 Email: <a href="mailto:bradleyfunny65@gmail.com">bradleyfunny65@gmail.com</a></p>
+
+<p>📞 Telephone: <a href="tel:+17818017814">781-801-7814</a></p>
+
+<p>🌎 Haiti • United States</p>
+
+<a class="btn" href="https://wa.me/17818017814"
+target="_blank"
+data-ht="Ekri nou sou WhatsApp"
+data-en="Message us on WhatsApp"
+data-fr="Écrivez-nous sur WhatsApp">Ekri nou sou WhatsApp</a>
+</div>
+
+</div>
+</section>
+
 </main>
-<footer>© 2026 MCAMP GROUP · <span data-i18n="footer">Toujou an vè. Ansanm pou yon pi bon demen.</span></footer>
+
+<footer>
+<h2>MCAMP <span>GROUP</span></h2>
+<p>Toujou an vè.</p>
+<p>Entreprenarya • Inovasyon • Devlopman</p>
+<p>© <span id="year"></span> MCAMP GROUP. All rights reserved.</p>
+</footer>
+
 <script>
-const translations={
-ht:{tagline:"Entrepreneuriat • Innovation • Développement",navHome:"Akèy",navAbout:"Konsènan nou",navServices:"Sèvis nou yo",navCompanies:"Branch MCAMP yo",navContact:"Kontakte nou",kicker:"Yon gwoup antrepriz",slogan:"Toujou an vè",intro:"Nou angaje pou sèvi kliyan ann Ayiti ak Ozetazini atravè sèvis serye, pwofesyonèl ak solisyon ki ankouraje devlopman.",explore:"Dekouvri sèvis nou yo →",talk:"Pale avèk nou",heroQuote:"Ansanm pou yon pi bon demen.",heroText:"Antreprenarya • Inovasyon • Devlopman",servicesTitle:"Sèvis nou yo",servicesSub:"Dekouvri domèn kote MCAMP ap devlope solisyon pou kliyan ak kominote yo.",s1:"Sèvis transfè lajan ak asistans pou tranzaksyon.",s2:"Asistans pou acha sou entènèt.",s3:"Sèvis achte ak vann dola, selon kondisyon ki aplikab.",s4:"Preparasyon taks ak asistans pou dokiman fiskal.",s5:"Sèvis netwayaj pou kay, biwo ak espas komèsyal.",s6:"Inisyativ ak sèvis nan domèn konstriksyon.",s7:"Pwojè agrikòl ak devlopman pwodiksyon.",s8:"Sèvis lave ak swen otomobil.",s9:"Kreyasyon kontni, medya ak kominikasyon.",aboutTitle:"Konsènan MCAMP GROUP",aboutText:"MCAMP GROUP se yon gwoup antrepriz k ap devlope plizyè aktivite ann Ayiti ak Ozetazini. Nou vle mete sèvis, inisyativ ak opòtinite ansanm pou reponn ak bezwen kliyan nou yo.",missionTitle:"Misyon nou",missionText:"Ofri sèvis ki serye, ankouraje antreprenarya epi kontribye nan devlopman ekonomik ak sosyal.",visionTitle:"Vizyon nou",visionText:"Bati yon gwoup antrepriz ki gen konfyans kliyan li yo epi ki grandi sou mache entènasyonal la.",branchesTitle:"Branch MCAMP yo",branchesSub:"Yon sèl gwoup, plizyè domèn aktivite.",b1:"Sèvis taks.",b2:"Transfè lajan ak sèvis finansye.",b3:"Netwayaj ak antretyen.",b4:"Konstriksyon.",b5:"Agrikilti ak elvaj.",b6:"Lave machin.",b7:"Medya ak kominikasyon.",contactTitle:"Kontakte MCAMP GROUP",contactSub:"Pou plis enfòmasyon sou sèvis nou yo, kontakte ekip la.",phone:"Telefòn",whatsapp:"Ekri nou sou WhatsApp →",footer:"Toujou an vè. Ansanm pou yon pi bon demen."},
-en:{tagline:"Entrepreneurship • Innovation • Development",navHome:"Home",navAbout:"About Us",navServices:"Our Services",navCompanies:"MCAMP Divisions",navContact:"Contact Us",kicker:"A business group",slogan:"Always growing",intro:"We are committed to serving clients in Haiti and the United States with reliable, professional services and development-focused solutions.",explore:"Explore our services →",talk:"Talk to us",heroQuote:"Together for a better tomorrow.",heroText:"Entrepreneurship • Innovation • Development",servicesTitle:"Our Services",servicesSub:"Explore the areas where MCAMP is developing solutions for clients and communities.",s1:"Money transfers and transaction assistance.",s2:"Assistance with online purchases.",s3:"USD buying and selling services, subject to applicable requirements.",s4:"Tax preparation and tax-document assistance.",s5:"Cleaning services for homes, offices, and commercial spaces.",s6:"Initiatives and services in construction.",s7:"Agricultural projects and production development.",s8:"Vehicle washing and care services.",s9:"Content creation, media, and communications.",aboutTitle:"About MCAMP GROUP",aboutText:"MCAMP GROUP is a business group developing activities in Haiti and the United States. We bring services, initiatives, and opportunities together to respond to our clients’ needs.",missionTitle:"Our Mission",missionText:"Provide reliable services, encourage entrepreneurship, and contribute to economic and social development.",visionTitle:"Our Vision",visionText:"Build a business group trusted by its clients and growing in international markets.",branchesTitle:"MCAMP Divisions",branchesSub:"One group, multiple areas of activity.",b1:"Tax services.",b2:"Money transfer and financial services.",b3:"Cleaning and maintenance.",b4:"Construction.",b5:"Agriculture and livestock.",b6:"Car washing.",b7:"Media and communications.",contactTitle:"Contact MCAMP GROUP",contactSub:"Contact our team for more information about our services.",phone:"Phone",whatsapp:"Message us on WhatsApp →",footer:"Always growing. Together for a better tomorrow."},
-fr:{tagline:"Entrepreneuriat • Innovation • Développement",navHome:"Accueil",navAbout:"À propos",navServices:"Nos services",navCompanies:"Les branches MCAMP",navContact:"Contact",kicker:"Un groupe d’entreprises",slogan:"Toujours en croissance",intro:"Nous nous engageons à servir les clients en Haïti et aux États-Unis avec des services fiables, professionnels et des solutions axées sur le développement.",explore:"Découvrir nos services →",talk:"Parlez avec nous",heroQuote:"Ensemble pour un avenir meilleur.",heroText:"Entrepreneuriat • Innovation • Développement",servicesTitle:"Nos services",servicesSub:"Découvrez les domaines dans lesquels MCAMP développe des solutions pour les clients et les communautés.",s1:"Transferts d’argent et assistance aux transactions.",s2:"Assistance pour les achats en ligne.",s3:"Services d’achat et de vente de dollars, selon les exigences applicables.",s4:"Préparation des déclarations fiscales et aide aux documents fiscaux.",s5:"Nettoyage de maisons, bureaux et espaces commerciaux.",s6:"Initiatives et services dans le domaine de la construction.",s7:"Projets agricoles et développement de la production.",s8:"Lavage et entretien automobile.",s9:"Création de contenu, médias et communication.",aboutTitle:"À propos de MCAMP GROUP",aboutText:"MCAMP GROUP est un groupe d’entreprises qui développe plusieurs activités en Haïti et aux États-Unis. Nous réunissons services, initiatives et opportunités pour répondre aux besoins de nos clients.",missionTitle:"Notre mission",missionText:"Offrir des services fiables, encourager l’entrepreneuriat et contribuer au développement économique et social.",visionTitle:"Notre vision",visionText:"Construire un groupe d’entreprises auquel les clients font confiance et qui se développe sur les marchés internationaux.",branchesTitle:"Les branches MCAMP",branchesSub:"Un seul groupe, plusieurs domaines d’activité.",b1:"Services fiscaux.",b2:"Transferts d’argent et services financiers.",b3:"Nettoyage et entretien.",b4:"Construction.",b5:"Agriculture et élevage.",b6:"Lavage automobile.",b7:"Médias et communication.",contactTitle:"Contacter MCAMP GROUP",contactSub:"Contactez notre équipe pour plus d’informations sur nos services.",phone:"Téléphone",whatsapp:"Écrivez-nous sur WhatsApp →",footer:"Toujours en croissance. Ensemble pour un avenir meilleur."}
-};
-document.querySelectorAll("[data-lang]").forEach(button=>button.addEventListener("click",()=>{
- const lang=button.dataset.lang;document.documentElement.lang=lang;
- document.querySelectorAll("[data-lang]").forEach(b=>b.classList.toggle("active",b===button));
- document.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(translations[lang][key])el.textContent=translations[lang][key];});
-}));
+function changeLang(lang) {
+document.querySelectorAll("[data-" + lang + "]").forEach(el => {
+el.textContent = el.getAttribute("data-" + lang);
+});
+
+document.documentElement.lang = lang;
+}
+
+document.getElementById("year").textContent =
+new Date().getFullYear();
 </script>
-</body></html>
+
+</body>
+</html>
